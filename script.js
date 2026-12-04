@@ -63,25 +63,13 @@ const contactForm =
 
 if (contactForm) {
 
-    contactForm.addEventListener(
-        "submit",
-        function(event) {
+   
+contactForm.addEventListener("submit", function(event) {
+    const name = document.getElementById("name").value;
 
-            event.preventDefault();
+    alert(`Thank you, ${name}! Your message is being sent.`);
+});
 
-            const name =
-                document.getElementById("name").value;
-
-            alert(
-                `Thank you, ${name}! Your message has been received.`
-            );
-
-            contactForm.reset();
-
-        }
-    );
-
-}
 
 
 /* =========================
